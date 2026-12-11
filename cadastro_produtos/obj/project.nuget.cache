@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "BsJN2Y1QKi0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\erick.rsantos9\\source\\repos\\cadastro_produtos\\cadastro_produtos\\cadastro_produtos.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\erick.rsantos9\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.15\\microsoft.extensions.dependencyinjection.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\erick.rsantos9\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.15\\microsoft.extensions.logging.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\erick.rsantos9\\.nuget\\packages\\mysqlconnector\\3.0.0\\mysqlconnector.3.0.0.nupkg.sha512",
+    "C:\\Users\\erick.rsantos9\\.nuget\\packages\\system.diagnostics.diagnosticsource\\10.0.15\\system.diagnostics.diagnosticsource.10.0.15.nupkg.sha512"
+  ],
+  "logs": []
+}
